@@ -1,0 +1,46 @@
+from app.models.agent import (
+    AgentDefinition,
+    ExecutionSession,
+    ExecutionTrace,
+    Orchestration,
+    SharedContext,
+    ToolDefinition,
+)
+from app.models.support import (
+    CRMContact,
+    Conversation,
+    ConversationStatus,
+    KnowledgeChunk,
+    KnowledgeDocument,
+    Message,
+    SupportChannel,
+    SupportDecisionLog,
+    SupportMessageRole,
+    Ticket,
+    TicketPriority,
+    TicketStatus,
+)
+from app.models.user import User, UserRole
+
+__all__ = [
+    "User",
+    "UserRole",
+    "AgentDefinition",
+    "ToolDefinition",
+    "Orchestration",
+    "ExecutionSession",
+    "ExecutionTrace",
+    "SharedContext",
+    "SupportChannel",
+    "ConversationStatus",
+    "SupportMessageRole",
+    "Conversation",
+    "Message",
+    "KnowledgeDocument",
+    "KnowledgeChunk",
+    "TicketStatus",
+    "TicketPriority",
+    "Ticket",
+    "CRMContact",
+    "SupportDecisionLog",
+]
