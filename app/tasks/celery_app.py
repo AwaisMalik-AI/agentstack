@@ -10,7 +10,7 @@ celery_app = Celery(
     "agentstack",
     broker=str(settings.CELERY_BROKER_URL),
     backend=str(settings.CELERY_RESULT_BACKEND),
-    include=["app.tasks.execution_tasks", "app.tasks.support_tasks"],
+    include=["app.tasks.execution_tasks", "app.tasks.support_tasks", "app.tasks.crew_tasks"],
 )
 
 celery_app.conf.update(

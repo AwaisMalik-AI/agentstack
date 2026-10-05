@@ -10,9 +10,9 @@ from app.api.routes import (
     agents,
     auth,
     conversations,
+    crews,
     crm,
     executions,
-    knowledge,
     monitoring,
     orchestrations,
     tickets,
@@ -36,8 +36,8 @@ app = FastAPI(
     title="AgentStack",
     description=(
         "Production multi-agent orchestration framework (agents, tools, orchestration, ReAct, tracing) "
-        "with a built-in AI customer support use case: conversations, RAG knowledge, CRM, tickets, "
-        "Celery follow-ups, and a supervisor quality gate."
+        "plus Crew-style handoff crews (support/research) with Celery workers, "
+        "conversations, CRM, tickets, and a supervisor quality gate."
     ),
     version=__version__,
     lifespan=lifespan,
@@ -51,7 +51,7 @@ api.include_router(orchestrations.router)
 api.include_router(executions.router)
 api.include_router(monitoring.router)
 api.include_router(conversations.router)
-api.include_router(knowledge.router)
+api.include_router(crews.router)
 api.include_router(tickets.router)
 api.include_router(crm.router)
 
@@ -65,5 +65,5 @@ def root() -> dict:
         "version": __version__,
         "docs": "/docs",
         "api": "/api",
-        "use_cases": ["multi_agent_orchestration", "ai_customer_support"],
+        "use_cases": ["multi_agent_orchestration", "ai_customer_support", "crew_handoffs"],
     }

@@ -2,6 +2,8 @@
 
 Production-oriented **backend** for defining agents with tools, composing **orchestrations** (sequential, parallel, router, conditional), executing with **shared session context**, and recording a full **ReAct execution trace** (think → tool call → tool result → response).
 
+**Latest:** Crew-style multi-agent handoffs (`/api/crews`) with shared memory, optional LLM calls, and a Celery worker (`agentstack.run_crew`). Presets: `support` (triage → resolver → QA) and `research` (scout → analyst → critic).
+
 ---
 
 ## Architecture (ASCII)
