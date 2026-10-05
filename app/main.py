@@ -12,6 +12,7 @@ from app.api.routes import (
     conversations,
     crews,
     crm,
+    evals,
     executions,
     monitoring,
     orchestrations,
@@ -52,6 +53,7 @@ api.include_router(executions.router)
 api.include_router(monitoring.router)
 api.include_router(conversations.router)
 api.include_router(crews.router)
+api.include_router(evals.router)
 api.include_router(tickets.router)
 api.include_router(crm.router)
 
